@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#13231f"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#e8c788" stroke-opacity=".45"/>
+  <path d="M13 16h38M13 48h38" stroke="#e8c788" stroke-width="1.4" stroke-opacity=".55"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="31" font-weight="700" fill="#e8c788">裂</text>
+</svg>
